@@ -165,6 +165,7 @@ MCP plugins extend what Claude can do. The great thing is they only "wake up" wh
 `setup.sh` handles Playwright and Context7 automatically. The others need a quick manual setup — copy `config/mcp.json` to `~/.claude/mcp.json` and fill in your paths and tokens (there are notes in the file explaining each one).
 
 ---
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`) and hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## 🛠️ Shell Helpers — For Claude's Use (and Yours)
 
