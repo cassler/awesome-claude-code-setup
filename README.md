@@ -161,11 +161,11 @@ MCP plugins extend what Claude can do. The great thing is they only "wake up" wh
 | **Filesystem** | Structured access to your files (optional, manual setup) |
 | **GitHub** | Read and write issues, PRs, and code on GitHub (needs a token) |
 | **Sequential Thinking** | Step-by-step structured reasoning for complex problems |
+| [**SupaSEO MCP**](https://github.com/Learnmore-smart/supaseo-mcp) | Free open-source GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`): checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud GEO tools |
 
 `setup.sh` handles Playwright and Context7 automatically. The others need a quick manual setup — copy `config/mcp.json` to `~/.claude/mcp.json` and fill in your paths and tokens (there are notes in the file explaining each one).
 
 ---
-
 ## 🛠️ Shell Helpers — For Claude's Use (and Yours)
 
 These are short commands that Claude uses behind the scenes to work faster in your project. You can run them yourself too!
